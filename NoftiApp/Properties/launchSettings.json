@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "NoftiApp (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "NoftiApp (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
