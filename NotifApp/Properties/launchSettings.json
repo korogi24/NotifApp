@@ -1,9 +1,9 @@
 {
   "profiles": {
-    "NoftiApp (Package)": {
+    "NotifApp (Package)": {
       "commandName": "MsixPackage"
     },
-    "NoftiApp (Unpackaged)": {
+    "NotifApp (Unpackaged)": {
       "commandName": "Project"
     }
   }

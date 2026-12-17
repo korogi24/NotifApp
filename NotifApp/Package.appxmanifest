@@ -10,14 +10,14 @@
   IgnorableNamespaces="uap uap10 rescap systemai">
 
   <Identity
-    Name="4a3f8ff1-324d-4ce3-b2da-a4e6f1be10fc"
+    Name="288b24b7-d339-431e-962f-b68dc06e8298"
     Publisher="CN=user"
     Version="1.0.0.0" />
 
-  <mp:PhoneIdentity PhoneProductId="4a3f8ff1-324d-4ce3-b2da-a4e6f1be10fc" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
+  <mp:PhoneIdentity PhoneProductId="288b24b7-d339-431e-962f-b68dc06e8298" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
   <Properties>
-    <DisplayName>NoftiApp</DisplayName>
+    <DisplayName>NotifApp</DisplayName>
     <PublisherDisplayName>user</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
     <uap10:PackageIntegrity>
@@ -39,8 +39,8 @@
       Executable="$targetnametoken$.exe"
       EntryPoint="$targetentrypoint$">
       <uap:VisualElements
-        DisplayName="NoftiApp"
-        Description="NoftiApp"
+        DisplayName="NotifApp"
+        Description="NotifApp"
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">

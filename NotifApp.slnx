@@ -4,7 +4,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="NoftiApp/NoftiApp.csproj" Id="9fc00864-1ad5-4f70-91a2-43777c4e0d1c">
+  <Project Path="NotifApp/NotifApp.csproj" Id="090c9a0c-5ab9-4d56-a8a7-0ad6b177b6ba">
     <Platform Solution="*|ARM64" Project="ARM64" />
     <Platform Solution="*|x64" Project="x64" />
     <Platform Solution="*|x86" Project="x86" />
