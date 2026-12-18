@@ -10,11 +10,11 @@
   IgnorableNamespaces="uap uap10 rescap systemai">
 
   <Identity
-    Name="288b24b7-d339-431e-962f-b68dc06e8298"
+    Name="003ad911-a7d1-47c5-8597-3b6c59750353"
     Publisher="CN=user"
     Version="1.0.0.0" />
 
-  <mp:PhoneIdentity PhoneProductId="288b24b7-d339-431e-962f-b68dc06e8298" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
+  <mp:PhoneIdentity PhoneProductId="003ad911-a7d1-47c5-8597-3b6c59750353" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
   <Properties>
     <DisplayName>NotifApp</DisplayName>

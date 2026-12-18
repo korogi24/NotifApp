@@ -13,8 +13,9 @@
             <RowDefinition Height="Auto" />
             <RowDefinition Height="*" />
         </Grid.RowDefinitions>
-
+    
         <CommandBar Grid.Row="0" Background="Transparent" Margin="8">
+            <AppBarButton Icon="Add" Label="新規作成" />
             <AppBarButton Icon="Setting" Label="設定" />
         </CommandBar>
     </Grid>
